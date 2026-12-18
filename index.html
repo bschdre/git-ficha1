@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício GitHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Exercício GitHub</h1>
+    <p>Esta ficha de trabalho foi realizada no âmbito da disciplina de <strong>Programação II</strong></p>
+
+    <div id="relogio">00:00:00</div>
+
+    <script>
+        function atualizarHoras() {
+            const agora = new Date();
+            const horas = String(agora.getHours()).padStart(2, '0');
+            const minutos = String(agora.getMinutes()).padStart(2, '0');
+            const segundos = String(agora.getSeconds()).padStart(2, '0');
+            
+            document.getElementById('relogio').textContent = `${horas}:${minutos}:${segundos}`;
+        }
+
+        setInterval(atualizarHoras, 1000);
+        atualizarHoras();
+    </script>
+
+</body>
+</html>
